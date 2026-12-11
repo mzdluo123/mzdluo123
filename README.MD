@@ -5,4 +5,6 @@
 
 * 只会搭火柴盒的Minecraft玩家 <img src="https://raw.githubusercontent.com/mzdluo123/blog_imgs/master/img/mc.ico" height="20" width="20"/> 
 * 初级动漫爱好者
+* Agent驾驶员和创造者
 * 全干工程师，啥都干🤣
+
